@@ -87,7 +87,7 @@ def draw_grid_flexible(rows, cols):
             print('|         ' * cols + '|')
     print('+ - - - - ' * cols + '+')
 
-draw_grid_flexible(2, 2)
+
 
 
 # 2.2 Agora vamos fazer o exercício 2 novamente, simplificando o código,
@@ -109,3 +109,6 @@ draw_grid_flexible(2, 2)
 # E se quisermos apenas 1, o padrão já está feito.
 
 draw_grid_flexible(1, 1)
+draw_grid_flexible(2, 2)
+draw_grid_flexible(3, 3)
+draw_grid_flexible(4, 4)
